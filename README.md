@@ -1,0 +1,2 @@
+# rdseikosas
+Lovable project files
